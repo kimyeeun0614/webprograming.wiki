@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내 첫 번째 웹페이지</title>
+</head>
+<body>
+    <h1>안녕하세요!</h1>
+    <p>이것은 내 첫 번째 웹페이지입니다.</p>
+    <!-- 주석 연습 . 주석은 ctrl + / -->
+    <!-- <p>My cat is <strong>very</strong> grumpy.</p> -->
+    <a href="https://naver.com"title="네이버로 이동 "target="네이버로 이동">네이버</a>
+</body>
+</html>
