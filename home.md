@@ -14,21 +14,21 @@
 ### `h1`~`h6`
 - block / 제목 태그
 - 숫자가 클수록 중요도가 낮아짐
-`p`
+### `p`
 - block / 문단 태그
-`div`
+### `div`
 - block / 그룹 지정 태그
 - 화면 분활하기도 함
-`strong`, `em`
+### `strong`, `em`
 - inline / 강조 태그
-`a`
+### `a`
 - inline / 링크 태그
 - 웹페이지의 링크 연결 (href)
-`span`
+### `span`
 - inline / 그룹화 태그
 - 인라인 요소를 그룹화
-`img`
+### `img`
 - inline / 이미지 태그
 - (src, alt)
-`br`
+### `br`
 - inline / 줄 바꿈 태그
