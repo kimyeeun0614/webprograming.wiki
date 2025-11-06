@@ -11,24 +11,24 @@
 * 개별 콘텐츠를 지정하는 <acticle> 태그
 * 하단 콘텐츠를 지정하는 <footer> 태그
 ## 서식 태그
-* <h1> ~ <h6>
-- block / 제목 태그
+* 제목 태그 **<h1> ~ <h6>**
+- block
 - 숫자가 클수록 중요도가 낮아짐
-* <p>
-- block / 문단 태그
-* <div>
-- block / 그룹 지정 태그
+* 문단 태그 **<p>**
+- block 
+* 그룹 지정 태그 **<div>**
+- block 
 - 화면 분활하기도 함
-* <strong>, <em>
-- inline / 강조 태그
-* <a>
-- inline / 링크 태그
+* 강조 태그 **<strong>, <em> **
+- inline 
+* 링크 태그 **<a>**
+- inline
 - 웹페이지의 링크 연결 (href)
-* <span>
-- inline / 그룹화 태그
+* 그룹화 태그 **<span>**
+- inline
 - 인라인 요소를 그룹화
-* <img> 
-- inline / 이미지 태그
+* 이미지 태그 **<img>**
+- inline 
 - (src, alt)
-* <br>
-- inline / 줄 바꿈 태그
+* 줄 바꿈 태그 **<br>**
+- inline
